@@ -1,0 +1,100 @@
+{
+  "nombre": "Bit (versión ella)",
+  "autor": "Asistente Virtual",
+  "ancho_cuadro": 128,
+  "alto_cuadro": 128,
+  "mira_a_la_derecha": true,
+  "icono": "icono.png",
+  "animaciones": {
+    "idle": {
+      "archivo": "idle.png",
+      "cuadros": 6,
+      "fps": 4,
+      "loop": true
+    },
+    "hablar": {
+      "archivo": "hablar.png",
+      "cuadros": 4,
+      "fps": 8,
+      "loop": true
+    },
+    "caminar": {
+      "archivo": "caminar.png",
+      "cuadros": 6,
+      "fps": 10,
+      "loop": true
+    },
+    "alerta": {
+      "archivo": "alerta.png",
+      "cuadros": 4,
+      "fps": 8,
+      "loop": true
+    },
+    "dormir": {
+      "archivo": "dormir.png",
+      "cuadros": 4,
+      "fps": 2,
+      "loop": true
+    },
+    "pensando": {
+      "archivo": "pensando.png",
+      "cuadros": 6,
+      "fps": 4,
+      "loop": true
+    },
+    "pensandohablar": {
+      "archivo": "pensandohablar.png",
+      "cuadros": 4,
+      "fps": 8,
+      "loop": true
+    },
+    "tonto": {
+      "archivo": "tonto.png",
+      "cuadros": 6,
+      "fps": 4,
+      "loop": true
+    },
+    "tontohablar": {
+      "archivo": "tontohablar.png",
+      "cuadros": 4,
+      "fps": 8,
+      "loop": true
+    },
+    "desafiante": {
+      "archivo": "desafiante.png",
+      "cuadros": 6,
+      "fps": 4,
+      "loop": true
+    },
+    "desafiantehablar": {
+      "archivo": "desafiantehablar.png",
+      "cuadros": 4,
+      "fps": 8,
+      "loop": true
+    },
+    "errorgrave": {
+      "archivo": "errorgrave.png",
+      "cuadros": 6,
+      "fps": 8,
+      "loop": true
+    },
+    "errorgravehablar": {
+      "archivo": "errorgravehablar.png",
+      "cuadros": 4,
+      "fps": 10,
+      "loop": true
+    },
+    "enojado": {
+      "archivo": "enojado.png",
+      "cuadros": 6,
+      "fps": 10,
+      "loop": true
+    },
+    "enojadohablar": {
+      "archivo": "enojadohablar.png",
+      "cuadros": 4,
+      "fps": 10,
+      "loop": true
+    }
+  }
+}

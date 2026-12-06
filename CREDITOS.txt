@@ -1,0 +1,38 @@
+ASISTENTE VIRTUAL — CRÉDITOS Y LICENCIAS
+
+Este programa NO incluye ningún motor de voz, modelo de voz ni sprites de terceros.
+Todo lo siguiente es opcional y se descarga desde Ajustes apretando un botón; cada
+componente tiene su propia licencia, que es la que rige su uso.
+
+Incluido en el instalador (se instalan con él)
+  • Python (PSF License)                    https://www.python.org
+  • PySide6 / Qt (LGPLv3)                    https://www.qt.io/qt-for-python
+  • psutil (BSD-3-Clause)                    https://github.com/giampaolo/psutil
+  • Pillow (HPND)                            https://python-pillow.org
+  • pip (MIT)                                https://pip.pypa.io
+
+Opcionales, se bajan con un botón (NO vienen con el programa)
+  • Voces de Microsoft vía edge-tts          https://github.com/rany2/edge-tts
+      Usa el servicio en línea de lectura de Microsoft Edge. Es un acceso no oficial: Microsoft
+      puede cambiarlo o limitarlo, y sus condiciones de uso son las del servicio.
+  • Kokoro (kokoro-onnx, modelo Apache-2.0)  https://github.com/thewh1teagle/kokoro-onnx
+      Incluye eSpeak NG (GPLv3+). Se instala aparte, en tu PC.
+  • Piper (piper-tts, GPLv3)                 https://github.com/OHF-Voice/piper1-gpl
+      Las voces de Piper tienen cada una su licencia (mirá la ficha de cada modelo).
+  • Vosk (Apache-2.0)                        https://alphacephei.com/vosk
+      Reconocimiento de voz sin internet; los modelos tienen su propia licencia.
+  • pyopenjtalk-plus (BSD-3-Clause)          lectura en japonés
+
+Datos y servicios
+  • Clima: Open-Meteo (CC BY 4.0)            https://open-meteo.com
+  • Traducción: MyMemory (uso gratuito)      https://mymemory.translated.net
+
+Código adaptado
+  • Las tablas de kana → fonemas de app/modulos/japones.py están adaptadas de "misaki"
+    (Apache License 2.0) https://github.com/hexgrad/misaki
+
+Apariencias (skins)
+  • "default", "bita" y "ejemplo_gif" fueron creadas para este programa.
+  • Las apariencias que agregues vos son tuyas: asegurate de tener derecho a usar esas imágenes.
+    Los personajes de otras obras suelen tener derechos de autor; para uso personal es tu
+    responsabilidad, y no conviene redistribuirlas.
